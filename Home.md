@@ -9,3 +9,4 @@ We have collected  22 central university LIS course curricula and syllabi as a d
 
 ![](https://github.com/Suman2022/LIS-topic-model/blob/main/Rplot01.png)
 
+``````````````> Examining per document per topic probability``````````````
